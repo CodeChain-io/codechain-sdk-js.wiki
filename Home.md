@@ -17,7 +17,7 @@
 ## Chain Methods
 
 - getBlockNumber() => Promise\<number\>
-- getBlockHash(number) => Promise<\H256\>
+- getBlockHash(number) => Promise<H256\>
 - getBlock(number) => Promise\<Block\>
 - getTransactions(H256) => Promise\<Transaction[]\>
 - getTransactionInvoice(H256) => Promise\<Invoice\>
