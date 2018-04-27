@@ -17,16 +17,21 @@
 
 ## Basic Methods
 
-- ping: () => Promise<String>
+- ping: () => Promise\<string\>
 
 ## Chain Methods
 
-- getBlockNumber: () => Promise<number>
-- getBlock: (blockNumber: number) => Promise<Block>
-- getTransactions: () => Promise<Transaction[]>
-- sendSignedTransaction: () => Promise<number>
+- getBlockNumber: () => Promise\<number\>
+- getBlock: (blockNumber: number) => Promise\<Block\>
+- getTransactions: (blockHash: H256) => Promise\<Transaction[]\>
+- sendSignedTransaction: () => Promise\<number\>
+
+## Network Methods
+
+- connectTo: (SocketAddr) => Promise\<?\>
+- exchangeKey: (SocketAddr) => Promise\<?\>
 
 ## Personal(?) Methods (Offline)
 
 - sign
-- ...
+- recover
