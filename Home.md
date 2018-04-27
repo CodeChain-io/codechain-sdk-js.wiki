@@ -32,23 +32,23 @@ Get the hash of the block of given number.
 
 **Returns** a Promise that resolves with a H256. 
 
-- getBlock(number) => Promise\<Block\>
-- getTransaction(txhash: H256) => Promise\<Transaction\>
-- getTransactions(blockhash: H256) => Promise\<Transaction[]\>
-- getTransactionInvoice(H256) => Promise\<Invoice\>
-- getAssetScheme(address: H256) => Promise<AssetScheme\>
-- sendSignedTransaction(SignedTransaction) => Promise\<number\>
-- getBalance(address: H160) => Promise\<U256\>
-- getNonce(address: H160) => Promise\<U256\>
+* ### getBlock `(number) => Promise<Block>`
+* ### getTransaction `(txhash: H256) => Promise<Transaction>`
+* ### getTransactions `(blockhash: H256) => Promise<Transaction[]>`
+* ### getTransactionInvoice `(H256) => Promise<Invoice>`
+* ### getAssetScheme `(address: H256) => Promise<AssetScheme>`
+* ### sendSignedTransaction `(SignedTransaction) => Promise<number>`
+* ### getBalance `(address: H160) => Promise<U256>`
+* ### getNonce `(address: H160) => Promise<U256>`
 
 ## Network Methods
 
-- connectTo(SocketAddr) => Promise\<?\>
-- exchangeKey(SocketAddr) => Promise\<?\>
+* ### connectTo `(SocketAddr) => Promise<?>`
+* ### exchangeKey `(SocketAddr) => Promise<?>`
 
 ## Local Methods (Offline)
 
-- sign(H256) => ?
-- blake256 => H256
+* ### sign `(H256) => ?`
+* ### blake256 `() => H256`
 
 
