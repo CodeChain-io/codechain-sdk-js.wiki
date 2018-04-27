@@ -19,7 +19,8 @@
 - getBlockNumber() => Promise\<number\>
 - getBlockHash(number) => Promise<H256\>
 - getBlock(number) => Promise\<Block\>
-- getTransactions(H256) => Promise\<Transaction[]\>
+- getTransaction(txhash: H256) => Promise\<Transaction\>
+- getTransactions(blockhash: H256) => Promise\<Transaction[]\>
 - getTransactionInvoice(H256) => Promise\<Invoice\>
 - getAssetScheme(address: H256) => Promise<AssetScheme\>
 - sendSignedTransaction(SignedTransaction) => Promise\<number\>
