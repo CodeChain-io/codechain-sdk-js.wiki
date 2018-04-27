@@ -12,8 +12,7 @@
 
 ## Basic Methods
 
-### ping
-#### `() => Promise<string>`
+* ### ping `() => Promise<string>`
 
 Send a ping to codechain RPC server.
 
@@ -21,15 +20,13 @@ Send a ping to codechain RPC server.
 
 ## Chain Methods
 
-### getBlockNumber
-#### `() => Promise<number>`
+* ### getBlockNumber `() => Promise<number>`
 
 Get latest block number.
 
 **Returns** a Promise that resolves with a number.
 
-### getBlockhash
-#### `(number) => Promise<H256>`
+* ### getBlockhash `(number) => Promise<H256>`
 
 Get the hash of the block of given number.
 
