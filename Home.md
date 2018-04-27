@@ -21,14 +21,19 @@
 - getBlock(number) => Promise\<Block\>
 - getTransactions(H256) => Promise\<Transaction[]\>
 - getTransactionInvoice(H256) => Promise\<Invoice\>
+- getAssetScheme(address: H256) => Promise<AssetScheme\>
 - sendSignedTransaction(SignedTransaction) => Promise\<number\>
 - getBalance(address: H160) => Promise\<U256\>
+- getNonce(address: H160) => Promise\<U256\>
 
 ## Network Methods
 
 - connectTo(SocketAddr) => Promise\<?\>
 - exchangeKey(SocketAddr) => Promise\<?\>
 
-## Personal(?) Methods (Offline)
+## Local Methods (Offline)
 
-- sign(Bytes) => ?
+- sign(H256) => ?
+- blake256 => H256
+
+
