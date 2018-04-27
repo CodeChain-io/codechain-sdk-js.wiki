@@ -1,16 +1,11 @@
 # Basic Types
 
-1. Block
-...
-
-2. Transaction
-...
-
-3. AssetScheme
-...
-
-4. Asset
-...
+- U256
+- H160, H256, H512
+- Block
+- Transaction
+- Action
+- AssetScheme
 
 
 # Supported Methods
@@ -25,6 +20,7 @@
 - getBlock: (blockNumber: number) => Promise\<Block\>
 - getTransactions: (blockHash: H256) => Promise\<Transaction[]\>
 - sendSignedTransaction: () => Promise\<number\>
+- getBalance: (Address: H160) => Promise\<U256\>
 
 ## Network Methods
 
