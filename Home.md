@@ -68,12 +68,13 @@ Get the AssetScheme of the given AssetScheme's address.
 
 ## Network Methods
 
-* #### connectTo `(SocketAddr) => Promise<?>`
+* #### addNode `(SocketAddr) => Promise<?>`
+* #### removeNode `(SocketAddr) => Promise<?>`
 * #### exchangeKey `(SocketAddr) => Promise<?>`
 
 ## Local Methods (Offline)
 
-* #### sign `(H256) => ?`
-* #### blake256 `() => H256`
+* #### sign `(private: H256) => ECDSASignature`
+* #### blake256 `(Buffer) => H256`
 
 
