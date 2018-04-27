@@ -3,10 +3,10 @@
 - U256
 - H160, H256, H512
 - Block
-- Transaction
-- Action
+- Transaction (nonce, fee, action, networkId)
+- SignedTransaction (Transaction, r, s, v)
+- Action (type, data)
 - AssetScheme
-
 
 # Supported Methods
 
@@ -16,18 +16,19 @@
 
 ## Chain Methods
 
-- getBlockNumber: () => Promise\<number\>
-- getBlock: (blockNumber: number) => Promise\<Block\>
-- getTransactions: (blockHash: H256) => Promise\<Transaction[]\>
-- sendSignedTransaction: () => Promise\<number\>
-- getBalance: (Address: H160) => Promise\<U256\>
+- getBlockNumber() => Promise\<number\>
+- getBlockHash(number) => Promise<\H256\>
+- getBlock(number) => Promise\<Block\>
+- getTransactions(H256) => Promise\<Transaction[]\>
+- getTransactionInvoice(H256) => Promise\<Invoice\>
+- sendSignedTransaction(SignedTransaction) => Promise\<number\>
+- getBalance(address: H160) => Promise\<U256\>
 
 ## Network Methods
 
-- connectTo: (SocketAddr) => Promise\<?\>
-- exchangeKey: (SocketAddr) => Promise\<?\>
+- connectTo(SocketAddr) => Promise\<?\>
+- exchangeKey(SocketAddr) => Promise\<?\>
 
 ## Personal(?) Methods (Offline)
 
-- sign
-- recover
+- sign(Bytes) => ?
