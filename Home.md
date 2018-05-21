@@ -37,7 +37,7 @@ Get the hash of the block of given number.
 
 **Returns** a Promise that resolves with a H256. 
 
-* #### getBlock `(~~number~~ | H256) => Promise<Block>`
+* #### getBlock `(number | H256) => Promise<Block>`
 
 Get the block of given number or hash
 
