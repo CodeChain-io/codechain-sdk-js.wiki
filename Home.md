@@ -55,11 +55,15 @@ Get the list of parcel in given block number or hash.
 
 **Returns** a Promise that resolves with a list of Transaction.
 
-* #### getParcelInvoice `(H256, number) => Promise<Invoice>`
+* #### getParcelInvoice `(H256, number) => Promise<Invoice>` (will be replaced with getTransactionInvoice)
 
 Get the invoice of given parcel hash. The second parameter indicates timeout that is to wait until the parcel is included to a block.
 
 **Returns** a Promise that resolves with a Invoice.
+
+* #### ~~getParcelInvoices~~ `(H256, timeout: number) => Promise<Invoice[]>`
+
+* #### ~~getTransactionInvoice~~ `(H256, timeout: number) => Promise<Invoice>`
 
 * #### ~~getAssetScheme~~ `(address: H256) => Promise<AssetScheme>`
 
@@ -76,6 +80,7 @@ Get the AssetScheme of the given AssetScheme's address.
 * #### ~~addNode~~ `(SocketAddr) => Promise<?>`
 * #### ~~removeNode~~ `(SocketAddr) => Promise<?>`
 * #### ~~exchangeKey~~ `(SocketAddr) => Promise<?>`
+* #### ~~getVersion~~ `() => Promise<string>`
 
 ## Local Methods (Offline)
 
