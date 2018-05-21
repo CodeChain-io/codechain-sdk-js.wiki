@@ -43,7 +43,7 @@ Get the block of given number or hash
 
 **Returns** a Promise that resolves with a Block.
 
-* #### ~~getParcel~~ `(H256) => Promise<Parcel>`
+* #### getParcel `(H256) => Promise<Parcel>`
 
 Get the parcel of the given hash
 
