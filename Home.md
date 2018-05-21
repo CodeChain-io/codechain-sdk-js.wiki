@@ -80,7 +80,12 @@ Get the AssetScheme of the given AssetScheme's address.
 * #### ~~addNode~~ `(SocketAddr) => Promise<?>`
 * #### ~~removeNode~~ `(SocketAddr) => Promise<?>`
 * #### ~~exchangeKey~~ `(SocketAddr) => Promise<?>`
-* #### ~~getVersion~~ `() => Promise<string>`
+
+## Node Info
+
+* #### ~~getNodeInto~~ `() => Promise<?>`
+
+**Returns** a Promise that resolves with a client version, protocol, consensus, enabled extension, ... etc
 
 ## Local Methods (Offline)
 
