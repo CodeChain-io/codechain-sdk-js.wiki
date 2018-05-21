@@ -3,9 +3,9 @@
 - U256
 - H160, H256, H512
 - Block (header, transaction, ... )
-- Transaction (nonce, fee, action, networkId)
-- SignedTransaction (Transaction, r, s, v)
-- Action
+- Parcel (nonce, fee, action, networkId)
+- SignedParcel (Action, ECDSASignatures)
+- Transaction
   - Noop
   - Payment
   - SetRegularKey
@@ -43,21 +43,21 @@ Get the block of given number or hash
 
 **Returns** a Promise that resolves with a Block.
 
-* #### ~~getTransaction~~ `(H256) => Promise<Transaction>`
+* #### ~~getParcel~~ `(H256) => Promise<Parcel>`
 
-Get the transaction of the given hash
+Get the parcel of the given hash
 
-**Returns** a Promise that resolves with a Transaction.
+**Returns** a Promise that resolves with a Parcel.
 
-* #### ~~getTransactions~~ `(number | H256) => Promise<Transaction[]>`
+* #### ~~getParcels~~ `(number | H256) => Promise<Parcel[]>`
 
-Get the list of transaction in given block number or hash.
+Get the list of parcel in given block number or hash.
 
 **Returns** a Promise that resolves with a list of Transaction.
 
-* #### getTransactionInvoice `(H256, number) => Promise<Invoice>`
+* #### getParcelInvoice `(H256, number) => Promise<Invoice>`
 
-Get the invoice of given transaction hash. The second parameter indicates timeout that is to wait until the transaction is included to a block.
+Get the invoice of given parcel hash. The second parameter indicates timeout that is to wait until the parcel is included to a block.
 
 **Returns** a Promise that resolves with a Invoice.
 
@@ -67,8 +67,8 @@ Get the AssetScheme of the given AssetScheme's address.
 
 **Returns** a Promise that resolves with a AssetScheme.
 
-* #### sendSignedTransaction `(SignedTransaction) => Promise<H256>`
-* #### ~~getBalance~~ `(address: H160) => Promise<U256>`
+* #### sendSignedParcel `(SignedParcel) => Promise<H256>`
+* #### getBalance `(address: H160) => Promise<U256>`
 * #### getNonce `(address: H160) => Promise<U256>`
 
 ## Network Methods
