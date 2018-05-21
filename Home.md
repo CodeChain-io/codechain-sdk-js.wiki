@@ -4,7 +4,7 @@
 - H160, H256, H512
 - Block (header, transaction, ... )
 - Parcel (nonce, fee, action, networkId)
-- SignedParcel (Action, ECDSASignatures)
+- SignedParcel (Transaction, ECDSASignatures)
 - Transaction
   - Noop
   - Payment
