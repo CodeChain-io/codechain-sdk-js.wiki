@@ -85,7 +85,7 @@ Get the AssetScheme of the given AssetScheme's address.
 
 * #### ~~getNodeInto~~ `() => Promise<?>`
 
-**Returns** a Promise that resolves with a client version, protocol, consensus, enabled extension, ... etc
+**Returns** a Promise that resolves with a client version, protocol, consensus, enabled extension, peer count, ... etc
 
 ## Local Methods (Offline)
 
