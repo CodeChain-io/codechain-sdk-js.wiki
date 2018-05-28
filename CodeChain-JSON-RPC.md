@@ -1,1 +1,1 @@
-TBA
+See CodeChain Wiki: https://github.com/kodebox-io/codechain/wiki/JSON-RPC
