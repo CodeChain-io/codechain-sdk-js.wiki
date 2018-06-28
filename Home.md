@@ -1,6 +1,6 @@
 # API Specification
 
-https://kodebox-io.github.io/codechain-sdk-js
+https://api.codechain.io/
 
 # CodeChain JSON-RPC Specification
 
