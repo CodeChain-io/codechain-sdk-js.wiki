@@ -4,6 +4,8 @@
  2. [Filenames](#filenames)
  3. [Module export](#module-export)
  4. [Tools](#tools)
+    1. [VS Code Plugins](#vs-code-plugins)
+    2. [TypeScript Formatter](#typescript-formatter)
 
 
 # TypeScript Styles
