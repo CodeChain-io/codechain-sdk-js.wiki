@@ -2,7 +2,7 @@
 
  1. [TypeScript Styles](#typescript-styles)
  2. [Filenames](#filenames)
- 3. [Module import/export)(#module-importexport)
+ 3. [Module export](#module-export)
  4. [Tools](#tools)
 
 
@@ -10,7 +10,7 @@
 
  * Refer to `tsconfig.json` and `tslint.json`
 
-# Filename
+# Filenames
 
  * Use snake_case for non-class component file (e.g. `src/utils.ts`)
  * Use the class name for class component file (e.g. `src/primitives/Block.ts`)
