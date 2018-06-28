@@ -29,5 +29,7 @@
 
 ## TypeScript Formatter
 
- * install tsfmt: `yarn global add typescript-formatter tslint`
- * run: `tsfmt -r` on the root directory
+ 1. install tsfmt
+    > `yarn global add typescript-formatter tslint`
+ 2. run tsfmt on the root directory
+    > `tsfmt -r`
