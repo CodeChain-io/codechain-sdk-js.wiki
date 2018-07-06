@@ -27,7 +27,7 @@
 
 ## Variable/Method name
 
- * Use **UPPERCASE** for constant variables
+ * Use **UPPERCASE** for variables for constant value
  * Use **camelCase** for others (e.g. signEcdsa)
  * Except JSON (e.g. getTransactionFromJSON)
 
