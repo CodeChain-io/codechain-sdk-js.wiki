@@ -7,15 +7,29 @@
     1. [VS Code Plugins](#vs-code-plugins)
     2. [TypeScript Formatter](#typescript-formatter)
 
-
 # TypeScript Styles
 
  * Refer to `tsconfig.json` and `tslint.json`
 
 # Filenames
 
- * Use snake_case for non-class component file (e.g. `src/utils.ts`)
+
+# Namings
+
+## File name
+
+ * Use **snake_case** for non-class component file (e.g. `src/utils.ts`)
  * Use the class name for class component file (e.g. `src/primitives/Block.ts`)
+
+## Class name
+
+ Use **PascalCase**, except for SDK class
+
+## Variable/Method name
+
+ * Use **UPPERCASE** for constant variables
+ * Use **camelCase** for others (e.g. signEcdsa)
+ * Except JSON (e.g. getTransactionFromJSON)
 
 # Module export
 
