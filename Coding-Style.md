@@ -4,7 +4,7 @@
  2. [Namings](#namings)
     1. [File name](#file-name)
     2. [Class name](#class-name)
-    3. [Variable/Method name](#variable-method-name)
+    3. [Variable/Method name](#variablemethod-name)
  3. [Module export](#module-export)
  4. [Tools](#tools)
     1. [VS Code Plugins](#vs-code-plugins)
