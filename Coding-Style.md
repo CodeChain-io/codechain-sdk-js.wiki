@@ -1,7 +1,10 @@
 # Table of contents
 
  1. [TypeScript Styles](#typescript-styles)
- 2. [Filenames](#filenames)
+ 2. [Namings](#namings)
+    1. [File name](#file-name)
+    2. [Class name](#class-name)
+    3. [Variable/Method name](#variable-method-name)
  3. [Module export](#module-export)
  4. [Tools](#tools)
     1. [VS Code Plugins](#vs-code-plugins)
@@ -10,9 +13,6 @@
 # TypeScript Styles
 
  * Refer to `tsconfig.json` and `tslint.json`
-
-# Filenames
-
 
 # Namings
 
