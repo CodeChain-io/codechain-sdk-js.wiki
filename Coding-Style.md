@@ -39,11 +39,10 @@
 
 ## VS Code Plugins
  * EditorConfig for VS Code
+ * Prettier - Code formatter
  * TSLint
 
 ## TypeScript Formatter
 
- 1. install tsfmt
-    > `yarn global add typescript-formatter tslint`
- 2. run tsfmt on the root directory
-    > `tsfmt -r`
+ 1. install dependencies by running `yarn`
+ 2. run `yarn fmt`
